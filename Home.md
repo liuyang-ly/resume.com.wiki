@@ -1,2 +1,2 @@
 Welcome to the resume.com wiki!
-![](resume.com/cvly.png)
+![](https://github.com/liuyang-ly/resume.com/cvly.png)
